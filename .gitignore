@@ -1,0 +1,57 @@
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Medias exclus du depot
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.svg
+*.ico
+*.pdf
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wmv
+*.flv
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.aac
+*.mid
+*.midi
+*.opus
+
+# Archives exclues
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+
+# Ebooks exclus
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.ibooks
+*.djvu
+
+# Dossiers locaux contenant des medias
+/assets/
+/Musique/
+
+# Ne pas traiter les structures imbriquees au-dela des dossiers racine directs
+*/*/

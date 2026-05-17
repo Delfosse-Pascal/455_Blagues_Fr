@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jukebox local</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-topbar">
+      <a class="page-brand" href="../index.html" target="_top">Le Diner des Blagues</a>
+      <nav class="page-actions" aria-label="Navigation de la page">
+        <a class="back-home" href="../index.html" target="_top">Retour à l'accueil</a>
+        <a class="btn" href="blagues.html">455 blagues</a>
+        <a class="btn" href="galerie.html">Galerie</a>
+        <a class="btn" href="sources.html">Sources</a>
+        <button class="theme-toggle" type="button" data-theme-toggle>Mode clair / sombre</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <p class="kicker">Pas de lecture automatique</p>
+      <h1>Jukebox</h1>
+      <p>
+        Cette page pilote le petit synthétiseur local de l'accueil quand elle est ouverte dans le cadre principal.
+        Aucun fichier distant n'est requis : le rythme est genere par le navigateur apres un clic volontaire.
+      </p>
+    </section>
+
+    <section class="jukebox-stage" aria-label="Scene musicale locale">
+      <div>
+        <h2>Chrome Twist</h2>
+        <div class="jukebox-controls">
+          <button class="audio-toggle" type="button" data-music-command="play" aria-label="Lancer la musique">Musique</button>
+          <button class="btn" type="button" data-music-command="mood">Changer le rythme</button>
+          <button class="btn" type="button" data-music-command="stop">Stop</button>
+          <button class="btn" type="button" data-expand-jukebox>Agrandir</button>
+        </div>
+        <p>La touche Echap referme la scene agrandie.</p>
+      </div>
+    </section>
+  </main>
+  <script src="../js/page.js"></script>
+</body>
+</html>
